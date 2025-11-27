@@ -62,7 +62,7 @@ Before running this application, make sure you have the following installed:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/machine-monitoring-dashboard.git
+git clone https://github.com/thimothythomas/machine-monitoring-dashboard.git
 cd machine-monitoring-dashboard
 ```
 
@@ -281,9 +281,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+**Timothy Thomas**
+- GitHub: [@thimothythomas](https://github.com/thimothythomas)
 
 ## 🙏 Acknowledgments
 
